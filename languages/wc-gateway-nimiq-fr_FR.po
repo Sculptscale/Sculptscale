@@ -2,8 +2,8 @@
 # This file is distributed under the same license as the Nimiq Cryptocurrency Checkout plugin.
 # Translators:
 # Talleyrand <baptistekugener@wanadoo.fr>, 2019
-# Matheo <matheo@nimiq.com>, 2020
 # Sören Schwert <hello@soerenschwert.de>, 2020
+# Matheo <matheo@nimiq.com>, 2020
 # 
 msgid ""
 msgstr ""
@@ -11,7 +11,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woocommerce-gateway-nimiq\n"
 "POT-Creation-Date: 2019-11-26T16:53:27+00:00\n"
 "PO-Revision-Date: 2019-11-19 15:53+0000\n"
-"Last-Translator: Sören Schwert <hello@soerenschwert.de>, 2020\n"
+"Last-Translator: Matheo <matheo@nimiq.com>, 2020\n"
 "Language-Team: French (https://www.transifex.com/nimiq-foundation/teams/104965/fr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -174,7 +174,7 @@ msgstr "Tous les réglages relatifs à/au %s"
 
 #: settings.php:59
 msgid "Wallet Address"
-msgstr "Adresse du portefeuille."
+msgstr "Adresse du Wallet."
 
 #: settings.php:61
 msgid "The Nimiq address that your customers will pay to."
@@ -255,7 +255,7 @@ msgstr "Ce champs est requis."
 #. translators: 1: Currency full name (e.g. 'Bitcoin'), 2: Setting name
 #: settings.php:132 settings.php:174 woo-nimiq-gateway.php:828
 msgid "Wallet Account Public Key"
-msgstr "Clé publique du portefeuille"
+msgstr "Clé publique du Wallet"
 
 #: settings.php:134
 msgid ""
@@ -280,7 +280,7 @@ msgstr ""
 "changer cela. Néanmoins il existe des portefeuilles tels que Coinomi qui "
 "afficheront un champ appelé \"Derivation\" ou \"BIP32\" qui ressemble aux "
 "valeurs dans la boîte de sélection, dans ce cas, choisissez la valeur qui "
-"correspond à celle affichée dans votre portefeuille."
+"correspond à celle affichée dans votre Wallet."
 
 #: settings.php:145
 msgid "Legacy"
@@ -576,9 +576,9 @@ msgid ""
 "Cryptocurrency Checkout is temporarily not available. Please try reloading "
 "this page. (Issue: price service did not return any pricing information.)"
 msgstr ""
-"Cryptocurrency Checkout est temporairement indisponible. Essayez de "
-"rafraichir la page s'il vous plaît. (Issue: price service did not return any"
-" pricing information)"
+"Cryptocurrency Checkout est temporairement indisponible. Veuillez essayer de"
+" rafraichir la page s'il vous plaît. (Issue: price service did not return "
+"any pricing information)"
 
 #: woo-nimiq-gateway.php:522
 msgid "What is Nimiq?"
@@ -589,8 +589,8 @@ msgid ""
 "Javascript is required to pay with cryptocurrency. Please activate "
 "Javascript to continue."
 msgstr ""
-"Javascript est requis pour payer en cryptomonnaies. Activez Javascript pour "
-"continuer."
+"Javascript est requis pour payer en cryptomonnaies. Veuillez activer "
+"Javascript pour continuer."
 
 #. translators: Used on the payment button: "PAY WITH <crypto icons>"
 #: woo-nimiq-gateway.php:573
@@ -626,7 +626,7 @@ msgstr "Vous devez confirmer le paiement en Nimiq d'abord."
 
 #: woo-nimiq-gateway.php:645
 msgid "Please contact support with this error message."
-msgstr "Merci de contactez le support avec ce message d'erreur."
+msgstr "Veuillez contacter le support avec ce message d'erreur."
 
 #: woo-nimiq-gateway.php:731
 msgid "Waiting for transaction to be validated."
