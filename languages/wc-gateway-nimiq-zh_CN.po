@@ -1,4 +1,4 @@
-# Copyright (C) 2019 Nimiq
+# Copyright (C) 2021 Nimiq
 # This file is distributed under the same license as the Nimiq Cryptocurrency Checkout plugin.
 # Translators:
 # Sven <sven@nimiq.com>, 2020
@@ -6,12 +6,12 @@
 # 
 msgid ""
 msgstr ""
-"Project-Id-Version: Nimiq Cryptocurrency Checkout 3.0.0\n"
+"Project-Id-Version: Nimiq Cryptocurrency Checkout 3.3.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woocommerce-gateway-nimiq\n"
-"POT-Creation-Date: 2019-11-26T16:53:27+00:00\n"
+"POT-Creation-Date: 2021-01-25T10:27:25+00:00\n"
 "PO-Revision-Date: 2019-11-19 15:53+0000\n"
 "Last-Translator: Miao Yu <miaoyu319@gmail.com>, 2020\n"
-"Language-Team: Chinese (https://www.transifex.com/nimiq-foundation/teams/104965/zh/)\n"
+"Language-Team: Chinese (https://www.transifex.com/nimiq-foundation/teams/110181/zh/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -78,7 +78,7 @@ msgid "Transaction validated and confirmed."
 msgstr "交易已验证并确认"
 
 #. translators: %d: Number of updated orders
-#: includes/bulk_actions.php:217 includes/validation_scheduler.php:64
+#: includes/bulk_actions.php:219 includes/validation_scheduler.php:64
 msgid "Updated %d order"
 msgid_plural "Updated %d orders"
 msgstr[0] "已更新 %d 个订单"
@@ -94,8 +94,7 @@ msgstr[0] "正在处理%d个订单"
 msgid "The currency %s is not supported by Coingecko."
 msgstr "Coingecko不支持%s货币"
 
-#: price_services/nimiqx.php:21 validation_services/etherscan.php:22
-#: validation_services/nimiqx.php:20
+#: price_services/nimiqx.php:21 validation_services/nimiqx.php:20
 msgid "API key not set."
 msgstr "未设置API密钥"
 
@@ -237,7 +236,7 @@ msgid "This field is required."
 msgstr "必填项"
 
 #. translators: 1: Currency full name (e.g. 'Bitcoin'), 2: Setting name
-#: settings.php:132 settings.php:174 woo-nimiq-gateway.php:828
+#: settings.php:132 settings.php:174 woo-nimiq-gateway.php:855
 msgid "Wallet Account Public Key"
 msgstr "钱包帐户公钥"
 
@@ -358,64 +357,64 @@ msgid ""
 "A margin to apply to crypto payments, in percent. Can also be negative."
 msgstr "适用于加密支付的保证金，以百分比为单位，也可以是负数"
 
-#: settings.php:270
+#: settings.php:273
 msgid "Validation Interval [minutes]"
 msgstr "验证间隔 [分钟]"
 
-#: settings.php:272
+#: settings.php:275
 msgid ""
 "Interval between validating transactions, in minutes. If you change this, "
 "disable and enable this plugin to apply the new interval."
 msgstr "验证交易之间的时间间隔，以分钟为单位。若您更改此设置，请关闭并重新启用此插件以应用新的间隔"
 
 #. translators: %d: Number of minutes
-#: settings.php:274 settings.php:291
+#: settings.php:277 settings.php:294
 msgid "Optional - Default: %d minutes"
 msgstr "可选 - 默认值：%d分钟"
 
-#: settings.php:279
+#: settings.php:282
 msgid "Checkout Behavior"
 msgstr "结帐行为"
 
-#: settings.php:281
+#: settings.php:284
 msgid ""
 "How should the user be forwarded to Nimiq Checkout to finalize the payment "
 "process, as a popup or by being redirected?"
 msgstr "如何将用户跳转到Nimiq结账完成付款流程，弹出窗口或通过重定向？"
 
-#: settings.php:288
+#: settings.php:291
 msgid "Payment Timeout"
 msgstr "付款超时"
 
-#: settings.php:290
+#: settings.php:293
 msgid ""
 "How many minutes to wait for a payment transaction before considering the "
 "order to have failed."
 msgstr "决定订单无效之前要等待支付交易的时间分钟数"
 
 #. translators: %s: Cryptocurrency name
-#: settings.php:297 settings.php:306 settings.php:314
+#: settings.php:300 settings.php:309 settings.php:317
 msgid "Required confirmations for %s"
 msgstr "需经过%s的确认"
 
-#: settings.php:299
+#: settings.php:302
 msgid ""
 "The number of confirmations required to accept a Nimiq transaction. Each "
 "confirmation takes 1 minute on average."
 msgstr "接受Nimiq交易所需的确认数，每次确认平均需要1分钟"
 
 #. translators: %d: Number of blocks
-#: settings.php:301 settings.php:309 settings.php:317
+#: settings.php:304 settings.php:312 settings.php:320
 msgid "Optional - Default: %d blocks"
 msgstr "可选 - 默认值：%d区块"
 
-#: settings.php:308
+#: settings.php:311
 msgid ""
 "The number of confirmations required to accept a Bitcoin transaction. Each "
 "confirmation takes 10 minutes on average."
 msgstr "接受比特币交易所需的确认数，每次确认平均需要10分钟"
 
-#: settings.php:316
+#: settings.php:319
 msgid ""
 "The number of confirmations required to accept an Ethereum transaction. Each"
 " confirmation takes 15 seconds on average."
@@ -428,22 +427,26 @@ msgstr "接受以太坊交易所需的确认数，每次确认平均需要15秒"
 msgid "Could not get the current blockchain height from %s."
 msgstr "无法从%s获取当前的区块链高度"
 
-#: validation_services/blockstream.php:72 validation_services/etherscan.php:45
+#: validation_services/blockstream.php:72 validation_services/etherscan.php:41
 #: validation_services/json_rpc_nim.php:65 validation_services/nimiqx.php:66
-#: validation_services/nimiq_watch.php:60 woo-nimiq-gateway.php:645
+#: validation_services/nimiq_watch.php:60 woo-nimiq-gateway.php:672
 msgid "Invalid transaction hash."
 msgstr "无效的交易哈希"
 
 #. translators: %s: Blockchain monitoring service
 #: validation_services/blockstream.php:177
-#: validation_services/etherscan.php:142
+#: validation_services/etherscan.php:138
 #: validation_services/json_rpc_nim.php:101
 msgid "Could not retrieve transaction information from %s."
 msgstr "无法从%s检索交易信息"
 
-#: validation_services/etherscan.php:51
+#: validation_services/etherscan.php:47
 msgid "Invalid merchant address."
 msgstr "无效的商家地址"
+
+#: validation_services/etherscan.php:237
+msgid "Etherscan API key not set."
+msgstr ""
 
 #: validation_services/json_rpc_nim.php:16
 msgid "API URL not set."
@@ -523,67 +526,67 @@ msgid ""
 "this page. (Issue: price service did not return any pricing information.)"
 msgstr "暂时无法使用加密货币结账组件。请尝试重新加载此页面。（问题：价格服务未返回任何价格信息。）"
 
-#: woo-nimiq-gateway.php:522
+#: woo-nimiq-gateway.php:538
 msgid "What is Nimiq?"
 msgstr "Nimiq是什么？"
 
-#: woo-nimiq-gateway.php:562
+#: woo-nimiq-gateway.php:578
 msgid ""
 "Javascript is required to pay with cryptocurrency. Please activate "
 "Javascript to continue."
 msgstr "欲以加密货币付款必须使用Javascript，请激活Javascript以继续。"
 
 #. translators: Used on the payment button: "PAY WITH <crypto icons>"
-#: woo-nimiq-gateway.php:573
+#: woo-nimiq-gateway.php:600
 msgid "PAY WITH"
 msgstr "使用...支付"
 
-#: woo-nimiq-gateway.php:581
+#: woo-nimiq-gateway.php:608
 msgid "Payment received"
 msgstr "已收到付款"
 
 #. translators: %s: Error message
-#: woo-nimiq-gateway.php:615 woo-nimiq-gateway.php:624
-#: woo-nimiq-gateway.php:627
+#: woo-nimiq-gateway.php:642 woo-nimiq-gateway.php:651
+#: woo-nimiq-gateway.php:654
 msgid "Nimiq Payment failed. (%s)."
 msgstr "Nimiq付款失败（%s）"
 
 #. translators: %s: Error message
-#: woo-nimiq-gateway.php:615
+#: woo-nimiq-gateway.php:642
 msgid "Response code not \"OK\""
 msgstr "响应代码不正确"
 
-#: woo-nimiq-gateway.php:624
+#: woo-nimiq-gateway.php:651
 msgid "Could not decode Hub result"
 msgstr "无法解码接口中心结果"
 
-#: woo-nimiq-gateway.php:627
+#: woo-nimiq-gateway.php:654
 msgid "Hub result is empty"
 msgstr "接口中心结果为空"
 
-#: woo-nimiq-gateway.php:640
+#: woo-nimiq-gateway.php:667
 msgid "You need to confirm the Nimiq payment first."
 msgstr "您必须先确认Nimiq付款"
 
-#: woo-nimiq-gateway.php:645
+#: woo-nimiq-gateway.php:672
 msgid "Please contact support with this error message."
 msgstr "请与支持人员联系告知此错误消息"
 
-#: woo-nimiq-gateway.php:731
+#: woo-nimiq-gateway.php:758
 msgid "Waiting for transaction to be validated."
 msgstr "等待交易验证中"
 
-#: woo-nimiq-gateway.php:753
+#: woo-nimiq-gateway.php:780
 msgid ""
 "You must fill in your store's Nimiq address to be able to accept payments in"
 " NIM."
 msgstr "您必须填写商店的Nimiq地址，才能接受NIM付款"
 
-#: woo-nimiq-gateway.php:755
+#: woo-nimiq-gateway.php:782
 msgid "Set your Nimiq address here."
 msgstr "在此处设置您的Nimiq地址"
 
 #. translators: 1: Currency full name (e.g. 'Bitcoin'), 2: Setting name
-#: woo-nimiq-gateway.php:828
+#: woo-nimiq-gateway.php:855
 msgid "<strong>%1$s %2$s</strong> was not saved:"
 msgstr "<strong>%1$s%2$s</strong>未保存"
